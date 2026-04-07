@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  @apply bg-light text-secondary dark:bg-dark dark:text-gray-200;
+}
+
+.video-card {
+  @apply bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-300 dark:bg-gray-800 dark:shadow-gray-900/20;
+}
+
+.video-thumbnail {
+  @apply relative w-full aspect-video bg-gray-200 dark:bg-gray-700;
+}
+
+.video-info {
+  @apply p-4;
+}
+
+.video-title {
+  @apply font-bold text-lg mb-1 line-clamp-2 dark:text-white;
+}
+
+.video-meta {
+  @apply text-sm text-gray-500 dark:text-gray-400;
+}
+
+.player-container {
+  @apply relative w-full bg-black;
+}
+
+.player-controls {
+  @apply absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-md font-medium transition-colors duration-200;
+}
+
+.btn-primary {
+  @apply bg-primary text-white hover:bg-primary/90;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 text-gray-800 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600;
+}
+
+.navbar {
+  @apply bg-white shadow-sm sticky top-0 z-50 dark:bg-gray-900 dark:shadow-gray-800/50;
+}
+
+.search-input {
+  @apply px-4 py-2 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent dark:bg-gray-800 dark:border-gray-700 dark:text-white;
+}
+
+.category-chip {
+  @apply px-3 py-1 rounded-full text-sm bg-gray-100 hover:bg-gray-200 cursor-pointer transition-colors duration-200 dark:bg-gray-800 dark:hover:bg-gray-700 dark:text-gray-200;
+}
+
+.category-chip.active {
+  @apply bg-primary text-white;
+}
